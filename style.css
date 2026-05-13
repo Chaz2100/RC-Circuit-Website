@@ -1,0 +1,96 @@
+body{
+    font-family: Arial;
+    font-size: 100%;
+}
+
+.RC-Circuit{
+    display: block;
+    margin: 0 auto; /* centers the image horizontally */
+    width: 35vw; /* 35% of the viewport width */
+    max-width: 50%;
+}
+
+#Main-Title{
+    display: flex;
+    flex-direction: row;
+    font-size: 40px;
+    justify-content: space-evenly; /* Spaces rows when flex-direction=row */
+}
+
+#Voltage-div{
+    display: flex;
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-evenly; /* Spaces rows for flex-direction=row */
+    align-items: center; /* Spaces columns for flex-direction=row */
+    font-size: 28px;
+    background-color: yellow;
+}
+#Resistor-div{
+    display: flex;
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-evenly; /* Spaces rows for flex-direction=row */
+    align-items: center; /* Spaces columns for flex-direction=row */
+    font-size: 28px;
+    background-color: yellow;
+}
+#Capacitor-div{
+    display: flex;
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-evenly; /* Spaces rows for flex-direction=row */
+    align-items: center; /* Spaces columns for flex-direction=row */
+    font-size: 28px;
+    background-color: yellow;
+}
+
+#Time-div{
+    display: flex;
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-evenly; /* Spaces rows for flex-direction=row */
+    align-items: center; /* Spaces columns for flex-direction=row */
+    font-size: 28px;
+    background-color: yellow;
+}
+
+.value-input{
+    /* must overwrite outer div (#Voltage-div, etc.) */
+    display: inline-flex; /* keeps flex layout but div will not take up the entire row */
+    gap: 8px; /* Keeps label and input 4px away from each other */
+}
+
+input{
+    /* affects all of the input boxes */
+    border: 3px solid #000; /* black borders */
+    border-radius: 5px;
+}
+
+#calculate{ /* Calculate Button */
+    display: block;
+    margin-left: auto; /* helps center the button horizontally */
+    margin-right: auto; /* helps center the button horizontally */
+    border: 4px solid #000;
+    color: black; /* button text color */
+    background-color: rgb(121, 255, 255);
+    height: 60px;
+    width: 150px;
+    font-size: 30px;
+}
+
+#results-div{
+    display: flex;
+    width: 100%;
+    flex-direction: row;
+    justify-content: center; /* Spaces rows for flex-direction=row */
+    align-items: center; /* Spaces columns for flex-direction=row */
+    font-size: 28px;
+    background-color: rgb(255, 212, 20);
+}
+
+#V_U{
+    padding-right: 60px;;
+}
+
+

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RC Circuit</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="Main-Title">RC Circuit Capacitor Voltage and Current Calculator</div>
+    <img src="Photos/RC Circuit.png" alt="RC Circuit Schematic" class="RC-Circuit">
+    <div id="Voltage-div"> <!--Lets you choose voltage value and units-->
+        <div class="value-input">
+            <label for="voltage_input">Voltage</label>
+            <input type="number" id="voltage_input" placeholder="Enter a number">
+        </div>
+        <div class="value-input">
+            <label for="voltage0_input">Initial Voltage (t=0)</label>
+            <input type="number" id="voltage0_input" placeholder="Enter a number">
+        </div>
+        <div class="value-input">
+            <label for="V_unit_input">Units</label>
+            <select id="V_unit_input">
+                <option value="0">V</option>
+                <option value="9">GV</option>
+                <option value="6">MV</option>
+                <option value="3">kV</option>
+                <option value="-3">mV</option>
+                <option value="-6">uV</option>
+                <option value="-9">nV</option>
+            </select>
+        </div>
+    </div>
+    <br>
+    <div id="Resistor-div"> <!--Lets you choose resistor value and units-->
+        <div class="value-input">
+            <label for="resistor_input">Resistance</label>
+            <input type="number" id="resistor_input" placeholder="Enter a number">
+        </div>
+        <div class="value-input">
+            <label for="R_unit_input">Units</label>
+            <select id="R_unit_input">
+                <option value="0">Ω</option>
+                <option value="12">TΩ</option>
+                <option value="9">GΩ</option>
+                <option value="6">MΩ</option>
+                <option value="3">kΩ</option>
+                <option value="-3">mΩ</option>
+            </select>
+        </div>
+    </div>
+    <br>
+    <div id="Capacitor-div"> <!--Lets you choose capacitor value and units-->
+        <div class="value-input">
+            <label for="capacitance_input">Capacitance</label>
+            <input type="number" id="capacitance_input" placeholder="Enter a number">
+        </div>
+        <div class="value-input">
+            <label for="C_unit_input">Units</label>
+            <select id="C_unit_input">
+                <option value="0">F</option>
+                <option value="3">kF</option>
+                <option value="-3">mF</option>
+                <option value="-6">uF</option>
+                <option value="-9">nF</option>
+                <option value="-12">pF</option>
+                <option value="-15">fF</option>
+            </select>
+        </div>
+    </div>
+    <br>
+    <div id="Time-div"> <!--Lets you choose time value and units-->
+        <div class="value-input">
+            <label for="time_input">Time</label>
+            <input type="number" id="time_input" placeholder="Enter a number">
+        </div>
+        <div class="value-input">
+            <label for="t_unit_input">Units</label>
+            <select id="t_unit_input">
+                <option value="0">s</option>
+                <option value="-3">ms</option>
+                <option value="-6">us</option>
+                <option value="-9">ns</option>
+                <option value="-12">pF</option>
+            </select>
+        </div>
+    </div>
+    <br>
+    <div>
+        <button id="calculate">Calculate</button>
+    </div>
+    <div id="results-div">
+        <p class="results">V<sub>C</sub> = <p id="V_C"></p><p id="V_U"></p></p>
+        <p class="results">I<sub>C</sub> = <p id="I_C"></p><p id="I_U"></p></p>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
